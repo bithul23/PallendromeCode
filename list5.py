@@ -1,0 +1,9 @@
+lst=[]
+lst.append(100)
+lst.append("guido")
+lst.append("van")
+lst.append("rossum")
+print(lst,id(lst))
+lst.append(True)
+lst.append(2+3j)
+print(lst,id(lst))
