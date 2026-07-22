@@ -2,8 +2,9 @@ word=input("Enter your word :")#cat
 rev=""
 for ch in word:
     rev=ch+rev
-print(rev)
-if(rev==ch):
-    print("Word is Pallindrome",word)
+print("reverse Word",rev)
+print("orginal Word",word)
+if(rev==word):
+    print("Pallindrome")
 else:
-    print("word
+    print("Not Pallindrome")
